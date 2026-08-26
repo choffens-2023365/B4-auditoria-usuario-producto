@@ -10,14 +10,14 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to ed
 .form-register{
     -fx-background-color: #006666;
 }
- 
+
 .form-register Label{
     -fx-text-fill: white;
     -fx-font-size: 16px;
-/*    -fx-font-family: " ";*/
+    /*    -fx-font-family: " ";*/
 }
- 
-.form-register TextField, 
+
+.form-register TextField,
 .form-register PasswordField{
     -fx-border-color: #006666;
     -fx-border-width: 2px;

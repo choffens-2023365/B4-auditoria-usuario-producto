@@ -9,16 +9,15 @@ package org.cristianhoffens.system.model;
  * @author informatica
  */
 public class Users {
+
     private String name;
-    private String lastname; 
+    private String lastname;
     private String email;
     private String user;
     private String password;
     private String id_user;
-    
-    
-    public Users(){
-        
+
+    public Users() {
     }
 
     public String getName() {
@@ -69,6 +68,21 @@ public class Users {
         this.id_user = id_user;
     }
 
-    
-    
+    public Users(String name, String lastname, String email, String user, String password, String id_user) {
+        this.name = name;
+        this.lastname = lastname;
+        this.email = email;
+        this.user = user;
+        this.password = password;
+        this.id_user = id_user;
+    }
+
+    public Users(String password, String email, String name, String lastname, String user) {
+        this.name = name;
+        this.lastname = lastname;
+        this.email = email;
+        this.user = user;
+        this.password = password;
+    }
+
 }
